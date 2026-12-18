@@ -1,0 +1,69 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.mainbg, .hider {
+    position: absolute;
+    cursor: default;
+}
+
+.hider {
+    cursor: none;
+}
+
+.mainbg {
+    width: 100vw;
+    height: 100vh;
+    color: yellow;
+    background-color: black;
+}
+
+.visibleContent {
+    position: relative;
+    left: 50%;
+    top: 15%;
+    transform: translate(-50%);
+    width: 40vw;
+}
+
+.header {
+    display: inline;
+    margin-left: -20%;
+    margin-top: -30%;
+    font-size: 5rem;
+}
+.increased_text {
+    display: inline;
+    font-size: 5rem;
+}
+.text_13 {
+    font-size: 1.3rem;
+}
+.text_11 {
+    font-size: 1.1rem;
+}
+.text_09 {
+    font-size: 0.9rem;
+}
+.text_07 {
+    font-size: 0.7rem;
+}
+.text_05 {
+    font-size: 0.5rem;
+}
+.text_03 {
+    font-size: 0.3rem;
+}
+.text_01 {
+    font-size: 0.1rem;
+}
+
+.startWord {
+    color: red;
+    /* cursor: pointer; */
+}
+
+._hidden {
+    display: none;
+}
